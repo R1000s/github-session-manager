@@ -20,7 +20,7 @@ Ensure the notes structure exists:
   ```markdown
   # Session Notes
 
-  This file contains chronological session logs for this project. Each session entry is created automatically by `/session-close`.
+  This file contains chronological session logs for this project. Each session entry is created automatically by `/close-session`.
 
   ---
   ```

@@ -19,8 +19,8 @@ Copy the commands to your global Claude Code commands directory:
 
 ```bash
 mkdir -p ~/.claude/commands
-cp .claude/commands/session-start.md ~/.claude/commands/
-cp .claude/commands/session-close.md ~/.claude/commands/
+cp .claude/commands/start-session.md ~/.claude/commands/
+cp .claude/commands/close-session.md ~/.claude/commands/
 ```
 
 ### 2. Configure Git (if not already done)
@@ -37,12 +37,12 @@ Navigate to any project directory and use the commands:
 ```bash
 cd /path/to/your/project
 # Start Claude Code and run:
-/session-start
+/start-session
 ```
 
 ## Commands
 
-### `/session-start`
+### `/start-session`
 
 Initializes a new development session:
 - Checks git repository status and syncs with remote
@@ -51,7 +51,7 @@ Initializes a new development session:
 - Presents context from previous session
 - Asks what you want to work on
 
-### `/session-close`
+### `/close-session`
 
 Closes the current development session:
 - Creates comprehensive summary of all work done
@@ -82,8 +82,8 @@ This creates a comprehensive project history useful for:
 your-project/
 ├── .claude/
 │   └── commands/           # (optional local copy)
-│       ├── session-start.md
-│       └── session-close.md
+│       ├── start-session.md
+│       └── close-session.md
 ├── notes/
 │   └── sessions.md         # Session history (auto-generated)
 ├── CLAUDE.md               # Project guidance for Claude

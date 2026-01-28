@@ -8,7 +8,7 @@ GitHub Session Manager is a session management system for AI-assisted developmen
 
 ## Session Management Commands
 
-### `/session-start`
+### `/start-session`
 Initializes a new development session:
 - Checks git repository status and configuration
 - Syncs with remote if behind
@@ -16,7 +16,7 @@ Initializes a new development session:
 - Creates notes structure if missing
 - Presents context from previous session
 
-### `/session-close`
+### `/close-session`
 Closes the current development session:
 - Creates comprehensive summary of all work done
 - Updates `notes/sessions.md` with detailed session log
